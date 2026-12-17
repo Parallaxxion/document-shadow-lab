@@ -1,0 +1,509 @@
+{
+  "engine": "tesseract 5.5.2",
+  "language": "chi_sim+eng",
+  "oem": 1,
+  "rois": 5,
+  "distinct_images": 3,
+  "normalization": "NFKC, lowercase, keep alphanumeric including CJK, drop spaces and punctuation",
+  "scope": "small convenience sample of fixed short printed text; not full-page accuracy, not handwriting benchmark",
+  "annotation": "AI visual transcription and independent AI visual review of source crops; not human expert labels",
+  "rois_sha256": "e18685941041a664cbdba79794aa033e665032e7b3f165b7483f0dd4b5656c2b",
+  "models": {
+    "chi_sim": {
+      "sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730",
+      "bytes": 2469156
+    },
+    "eng": {
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "bytes": 4113088
+    }
+  },
+  "summary": {
+    "input": {
+      "errors": 23,
+      "characters": 47,
+      "pooled_cer": 0.48936170212765956,
+      "roi_mean_cer": 0.5
+    },
+    "closing": {
+      "errors": 18,
+      "characters": 47,
+      "pooled_cer": 0.3829787234042553,
+      "roi_mean_cer": 0.4431818181818182
+    },
+    "proposed": {
+      "errors": 18,
+      "characters": 47,
+      "pooled_cer": 0.3829787234042553,
+      "roi_mean_cer": 0.4431818181818182
+    },
+    "refined": {
+      "errors": 12,
+      "characters": 47,
+      "pooled_cer": 0.2553191489361702,
+      "roi_mean_cer": 0.3
+    }
+  },
+  "rows": [
+    {
+      "id": "osr003_title",
+      "image_id": "osr_Test003",
+      "method": "input",
+      "characters": 8,
+      "errors": 1,
+      "cer": 0.125,
+      "reference": "选择图画书的方法",
+      "prediction": "选择图画书的万法\n",
+      "raw_box": [
+        700,
+        220,
+        2110,
+        465
+      ],
+      "evaluated_box": [
+        278,
+        87,
+        837,
+        185
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_title",
+      "image_id": "osr_Test003",
+      "method": "closing",
+      "characters": 8,
+      "errors": 2,
+      "cer": 0.25,
+      "reference": "选择图画书的方法",
+      "prediction": "选择图男书的万法\n",
+      "raw_box": [
+        700,
+        220,
+        2110,
+        465
+      ],
+      "evaluated_box": [
+        278,
+        87,
+        837,
+        185
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_title",
+      "image_id": "osr_Test003",
+      "method": "proposed",
+      "characters": 8,
+      "errors": 2,
+      "cer": 0.25,
+      "reference": "选择图画书的方法",
+      "prediction": "选择图男书的万法\n",
+      "raw_box": [
+        700,
+        220,
+        2110,
+        465
+      ],
+      "evaluated_box": [
+        278,
+        87,
+        837,
+        185
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_title",
+      "image_id": "osr_Test003",
+      "method": "refined",
+      "characters": 8,
+      "errors": 2,
+      "cer": 0.25,
+      "reference": "选择图画书的方法",
+      "prediction": "选择图男书的万法\n",
+      "raw_box": [
+        700,
+        220,
+        2110,
+        465
+      ],
+      "evaluated_box": [
+        278,
+        87,
+        837,
+        185
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_sentence",
+      "image_id": "osr_Test003",
+      "method": "input",
+      "characters": 11,
+      "errors": 11,
+      "cer": 1.0,
+      "reference": "是通过文字来看图画书的。",
+      "prediction": "CHILE RB MH.\n",
+      "raw_box": [
+        150,
+        3160,
+        1550,
+        3350
+      ],
+      "evaluated_box": [
+        60,
+        1254,
+        615,
+        1329
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_sentence",
+      "image_id": "osr_Test003",
+      "method": "closing",
+      "characters": 11,
+      "errors": 1,
+      "cer": 0.09090909090909091,
+      "reference": "是通过文字来看图画书的。",
+      "prediction": "是通过文字来看图面书的。\n",
+      "raw_box": [
+        150,
+        3160,
+        1550,
+        3350
+      ],
+      "evaluated_box": [
+        60,
+        1254,
+        615,
+        1329
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_sentence",
+      "image_id": "osr_Test003",
+      "method": "proposed",
+      "characters": 11,
+      "errors": 1,
+      "cer": 0.09090909090909091,
+      "reference": "是通过文字来看图画书的。",
+      "prediction": "是通过文字来看图面书的。\n",
+      "raw_box": [
+        150,
+        3160,
+        1550,
+        3350
+      ],
+      "evaluated_box": [
+        60,
+        1254,
+        615,
+        1329
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr003_sentence",
+      "image_id": "osr_Test003",
+      "method": "refined",
+      "characters": 11,
+      "errors": 0,
+      "cer": 0.0,
+      "reference": "是通过文字来看图画书的。",
+      "prediction": "是通过文字来看图画书的。\n",
+      "raw_box": [
+        150,
+        3160,
+        1550,
+        3350
+      ],
+      "evaluated_box": [
+        60,
+        1254,
+        615,
+        1329
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_six",
+      "image_id": "osr_Test005",
+      "method": "input",
+      "characters": 8,
+      "errors": 8,
+      "cer": 1.0,
+      "reference": "一乐说：“我要六片肉。”",
+      "prediction": "",
+      "raw_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "evaluated_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_six",
+      "image_id": "osr_Test005",
+      "method": "closing",
+      "characters": 8,
+      "errors": 8,
+      "cer": 1.0,
+      "reference": "一乐说：“我要六片肉。”",
+      "prediction": "",
+      "raw_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "evaluated_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_six",
+      "image_id": "osr_Test005",
+      "method": "proposed",
+      "characters": 8,
+      "errors": 8,
+      "cer": 1.0,
+      "reference": "一乐说：“我要六片肉。”",
+      "prediction": "",
+      "raw_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "evaluated_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_six",
+      "image_id": "osr_Test005",
+      "method": "refined",
+      "characters": 8,
+      "errors": 8,
+      "cer": 1.0,
+      "reference": "一乐说：“我要六片肉。”",
+      "prediction": "",
+      "raw_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "evaluated_box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_half",
+      "image_id": "osr_Test005",
+      "method": "input",
+      "characters": 12,
+      "errors": 0,
+      "cer": 0.0,
+      "reference": "许三观说：“肥瘦各一半才好吃。”",
+      "prediction": "许三观说:“肥瘦各一半才好吃。\n",
+      "raw_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "evaluated_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_half",
+      "image_id": "osr_Test005",
+      "method": "closing",
+      "characters": 12,
+      "errors": 0,
+      "cer": 0.0,
+      "reference": "许三观说：“肥瘦各一半才好吃。”",
+      "prediction": "许三观说:“肥瘦各一半才好吃。\n",
+      "raw_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "evaluated_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_half",
+      "image_id": "osr_Test005",
+      "method": "proposed",
+      "characters": 12,
+      "errors": 0,
+      "cer": 0.0,
+      "reference": "许三观说：“肥瘦各一半才好吃。”",
+      "prediction": "许三观说:“肥瘦各一半才好吃。\n",
+      "raw_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "evaluated_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "psm": 6
+    },
+    {
+      "id": "osr005_half",
+      "image_id": "osr_Test005",
+      "method": "refined",
+      "characters": 12,
+      "errors": 0,
+      "cer": 0.0,
+      "reference": "许三观说：“肥瘦各一半才好吃。”",
+      "prediction": "许三观说:“肥瘦各一半才好吃。\n",
+      "raw_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "evaluated_box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "psm": 6
+    },
+    {
+      "id": "rapid_contract_line",
+      "image_id": "rapid_demo",
+      "method": "input",
+      "characters": 8,
+      "errors": 3,
+      "cer": 0.375,
+      "reference": "1、乙方按甲方要求，",
+      "prediction": "1乙方护用方要村\n",
+      "raw_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "evaluated_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "psm": 6
+    },
+    {
+      "id": "rapid_contract_line",
+      "image_id": "rapid_demo",
+      "method": "closing",
+      "characters": 8,
+      "errors": 7,
+      "cer": 0.875,
+      "reference": "1、乙方按甲方要求，",
+      "prediction": "1, SARA,\n",
+      "raw_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "evaluated_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "psm": 6
+    },
+    {
+      "id": "rapid_contract_line",
+      "image_id": "rapid_demo",
+      "method": "proposed",
+      "characters": 8,
+      "errors": 7,
+      "cer": 0.875,
+      "reference": "1、乙方按甲方要求，",
+      "prediction": "1, CRAMER,\n",
+      "raw_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "evaluated_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "psm": 6
+    },
+    {
+      "id": "rapid_contract_line",
+      "image_id": "rapid_demo",
+      "method": "refined",
+      "characters": 8,
+      "errors": 2,
+      "cer": 0.25,
+      "reference": "1、乙方按甲方要求，",
+      "prediction": "1乙方披甲方要要，\n",
+      "raw_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "evaluated_box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "psm": 6
+    }
+  ]
+}

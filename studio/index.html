@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>文档阴影去除与文字保真增强系统</title><link rel="stylesheet" href="ui.css">
+<header><div><svg width="35" height="39" viewBox="0 0 35 39" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 13V4h9M22 4h9v9M31 26v9h-9M13 35H4v-9M9 14h17M9 20h17M9 26h11"/></svg><strong>文档阴影去除与文字保真增强系统</strong></div><nav><button id="home" class="on">文档处理</button><button id="lab">算法实验室</button></nav><small>●　本机处理</small></header>
+<main><section><div class="toolbar"><h2>效果对比</h2><span id="size"></span><button id="zoom">局部放大</button><button id="reset">复位</button></div>
+<div id="stage"><div id="frame"><img id="before" alt=""><img id="after" alt=""><div id="divider"><b>‹ ›</b></div><input type="range" min="0" max="100" value="50" aria-label="拖动比较原图和结果" id="split"><canvas id="lens" width="360" height="360"></canvas></div><span class="tag" id="left">原图</span><span class="tag right" id="right">处理后</span></div>
+<div class="foot"><span id="hint">左右拖动分隔线，对比同一位置的文字和纸面</span><span id="ratio">50%</span></div></section>
+<aside id="analysis" hidden>
+<h2>算法对比</h2><p>选择左右两侧的处理阶段，拖动分隔线查看局部差异。</p>
+<div class="row">左侧<select id="first"></select></div><div class="row">右侧<select id="second"></select></div>
+<div id="presets"></div><hr><h2>灰度直方图</h2><p id="legend"></p><canvas id="hist" width="560" height="200"></canvas><small>暗　0　　　　　　　　　　　255　亮</small><p id="explain"></p><button id="back">返回工作台调参</button></aside><aside id="controls"><h2>选择文档</h2><label id="drop" tabindex="0"><input id="upload" type="file" accept="image/jpeg,image/png,image/webp" hidden><strong>＋　上传照片</strong><small>拖放或粘贴图片 · 最大 16 MB</small></label>
+<div class="row">示例图片<span id="filename"></span></div><div id="examples"></div>
+<hr><h2>处理设置</h2><div id="settings"><label class="row">输出模式<select id="mode"><option value="reading">阅读增强</option><option value="ocr">识别预处理</option></select></label><small id="note">V4 · 优先改善纸面亮度和阴影边界</small><label class="row" for="power">校正强度 <output id="value">85%</output></label><input type="range" id="power" min="0" max="100" value="85" step="5"><label class="row">最长边上限<select id="side"><option>960</option><option selected>1600</option><option>2400</option></select></label></div>
+<button id="apply">处理照片</button><div class="exports"><a id="download" download="文档增强.png">下载 PNG</a><button id="pdf" disabled>导出 PDF</button></div><small id="status" role="status"></small></aside></main>
+<script src="ui.js"></script></html>

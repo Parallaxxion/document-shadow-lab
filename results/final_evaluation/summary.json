@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "input": {
+      "psnr": 17.361639063817424,
+      "ssim": 0.9002887392857769,
+      "mae": 27.65759667925231,
+      "foreground_mae": 22.64958341223617,
+      "shadow_mae": 56.06894119194973,
+      "nonshadow_mae": 15.10892816350243
+    },
+    "closing": {
+      "psnr": 17.95124335874273,
+      "ssim": 0.9136620685422933,
+      "mae": 29.158362063012945,
+      "foreground_mae": 21.172562954898908,
+      "shadow_mae": 28.905855992748858,
+      "nonshadow_mae": 29.470101991471665
+    },
+    "proposed": {
+      "psnr": 18.33834450224292,
+      "ssim": 0.9148229621984221,
+      "mae": 27.971164518867443,
+      "foreground_mae": 21.754393954625833,
+      "shadow_mae": 27.253377423701295,
+      "nonshadow_mae": 28.473175103636116
+    },
+    "refined": {
+      "psnr": 18.38290707716914,
+      "ssim": 0.9132290924249066,
+      "mae": 27.75736145636048,
+      "foreground_mae": 20.828264153350162,
+      "shadow_mae": 27.035693630579132,
+      "nonshadow_mae": 28.29101945067263
+    }
+  },
+  "paired_group_comparisons": {
+    "closing": {
+      "psnr": {
+        "group_mean_delta": 0.5475170111461344,
+        "group_bootstrap_95ci": [
+          0.3726003470061701,
+          0.7677341017349373
+        ],
+        "document_groups": 16
+      },
+      "ssim": {
+        "group_mean_delta": 0.00011401553539978904,
+        "group_bootstrap_95ci": [
+          -0.0007682756103860081,
+          0.0011806138503281786
+        ],
+        "document_groups": 16
+      },
+      "foreground_mae": {
+        "group_mean_delta": -0.39901356173112934,
+        "group_bootstrap_95ci": [
+          -0.7864481793810554,
+          -0.037831364670261235
+        ],
+        "document_groups": 16
+      }
+    },
+    "proposed": {
+      "psnr": {
+        "group_mean_delta": 0.042926607921193294,
+        "group_bootstrap_95ci": [
+          0.02239051001905762,
+          0.06581562173396464
+        ],
+        "document_groups": 16
+      },
+      "ssim": {
+        "group_mean_delta": -0.0014649029256424903,
+        "group_bootstrap_95ci": [
+          -0.0018159962127781144,
+          -0.0011143235435938609
+        ],
+        "document_groups": 16
+      },
+      "foreground_mae": {
+        "group_mean_delta": -0.8709329779214712,
+        "group_bootstrap_95ci": [
+          -1.107479067702195,
+          -0.6181425929171834
+        ],
+        "document_groups": 16
+      }
+    }
+  },
+  "uint8_optimization_exact_matches": 176,
+  "test_images": 176,
+  "historical_test_previously_seen": true,
+  "refinement_selection_used_validation_only": true,
+  "official_mask_threshold": 127,
+  "mask_semantics": "white shadow, dark non-shadow; checked against paired source images",
+  "model_sha256": "5c509866ef5ef5739099936ad8bd0e1e120ed6a73eeb6fff742d7314fd15d25f",
+  "frozen_config": {
+    "method": "refined",
+    "config": {
+      "kernel": 41,
+      "sigma": 7.0,
+      "threshold": 0.88,
+      "max_gain": 3.0,
+      "target_quantile": 95.0
+    },
+    "protection": 0.25,
+    "validation_n": 61,
+    "selected_by": "among nonzero-protection candidates whose mean foreground MAE is <= the closing baseline, choose highest mean PSNR; if none qualify, do not promote",
+    "algorithm_sha256": "5c509866ef5ef5739099936ad8bd0e1e120ed6a73eeb6fff742d7314fd15d25f",
+    "original_test_results_already_seen": true,
+    "test_used_for_this_selection": false,
+    "validation_summary": {
+      "psnr": 18.871332276034135,
+      "ssim": 0.9090316770501645,
+      "mae": 26.328792919362076,
+      "foreground_mae": 22.170220740879717,
+      "ms_contended": 56.8000908299792
+    }
+  },
+  "max_side": 960,
+  "date": "2026-12-13"
+}

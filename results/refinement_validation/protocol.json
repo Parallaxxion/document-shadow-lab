@@ -1,0 +1,28 @@
+{
+  "split": "validation only",
+  "n": 61,
+  "candidate_protection": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "selection_rule": "among nonzero-protection candidates whose mean foreground MAE is <= the closing baseline, choose highest mean PSNR; if none qualify, do not promote",
+  "caveat": "Original test aggregate results were already seen before refinement; no test images/results are loaded by this script.",
+  "configs": {
+    "closing": {
+      "kernel": 15,
+      "sigma": 7.0,
+      "threshold": 0.88,
+      "max_gain": 3.0,
+      "target_quantile": 95.0
+    },
+    "proposed": {
+      "kernel": 41,
+      "sigma": 7.0,
+      "threshold": 0.88,
+      "max_gain": 3.0,
+      "target_quantile": 95.0
+    }
+  },
+  "source_sha256": "618fcd350fa1957de3caae194c78750e241c849d6af691124602ed5d8bd527cf"
+}

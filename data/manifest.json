@@ -1,0 +1,1661 @@
+[
+  {
+    "id": "001_001",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_001.jpg",
+    "reference": "data/raw/Control_GT01/001_001.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_002",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_002.jpg",
+    "reference": "data/raw/Control_GT01/001_002.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_003",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_003.jpg",
+    "reference": "data/raw/Control_GT01/001_003.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_004",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_004.jpg",
+    "reference": "data/raw/Control_GT01/001_004.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_005",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_005.jpg",
+    "reference": "data/raw/Control_GT01/001_005.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_007",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_007.jpg",
+    "reference": "data/raw/Control_GT01/001_007.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_009",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_009.jpg",
+    "reference": "data/raw/Control_GT01/001_009.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_010",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_010.jpg",
+    "reference": "data/raw/Control_GT01/001_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_011",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_011.jpg",
+    "reference": "data/raw/Control_GT01/001_011.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_012",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_012.jpg",
+    "reference": "data/raw/Control_GT01/001_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_020",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_020.jpg",
+    "reference": "data/raw/Control_GT01/001_020.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_024",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_024.jpg",
+    "reference": "data/raw/Control_GT01/001_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_026",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_026.jpg",
+    "reference": "data/raw/Control_GT01/001_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_028",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_028.jpg",
+    "reference": "data/raw/Control_GT01/001_028.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_029",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_029.jpg",
+    "reference": "data/raw/Control_GT01/001_029.jpg",
+    "split": "test"
+  },
+  {
+    "id": "001_030",
+    "group": "001",
+    "input": "data/raw/Control_Original01/001_030.jpg",
+    "reference": "data/raw/Control_GT01/001_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_001",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_001.jpg",
+    "reference": "data/raw/Control_GT01/002_001.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_004",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_004.jpg",
+    "reference": "data/raw/Control_GT01/002_004.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_005",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_005.jpg",
+    "reference": "data/raw/Control_GT01/002_005.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_012",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_012.jpg",
+    "reference": "data/raw/Control_GT01/002_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_013",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_013.jpg",
+    "reference": "data/raw/Control_GT01/002_013.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_015",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_015.jpg",
+    "reference": "data/raw/Control_GT01/002_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_019",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_019.jpg",
+    "reference": "data/raw/Control_GT01/002_019.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_020",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_020.jpg",
+    "reference": "data/raw/Control_GT01/002_020.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_021",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_021.jpg",
+    "reference": "data/raw/Control_GT01/002_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_022",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_022.jpg",
+    "reference": "data/raw/Control_GT01/002_022.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_023",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_023.jpg",
+    "reference": "data/raw/Control_GT01/002_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_027",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_027.jpg",
+    "reference": "data/raw/Control_GT01/002_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_028",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_028.jpg",
+    "reference": "data/raw/Control_GT01/002_028.jpg",
+    "split": "test"
+  },
+  {
+    "id": "002_030",
+    "group": "002",
+    "input": "data/raw/Control_Original01/002_030.jpg",
+    "reference": "data/raw/Control_GT01/002_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_001",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_001.jpg",
+    "reference": "data/raw/Control_GT01/003_001.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_003",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_003.jpg",
+    "reference": "data/raw/Control_GT01/003_003.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_004",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_004.jpg",
+    "reference": "data/raw/Control_GT01/003_004.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_005",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_005.jpg",
+    "reference": "data/raw/Control_GT01/003_005.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_008",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_008.jpg",
+    "reference": "data/raw/Control_GT01/003_008.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_009",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_009.jpg",
+    "reference": "data/raw/Control_GT01/003_009.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_010",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_010.jpg",
+    "reference": "data/raw/Control_GT01/003_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_011",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_011.jpg",
+    "reference": "data/raw/Control_GT01/003_011.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_013",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_013.jpg",
+    "reference": "data/raw/Control_GT01/003_013.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_014",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_014.jpg",
+    "reference": "data/raw/Control_GT01/003_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_015",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_015.jpg",
+    "reference": "data/raw/Control_GT01/003_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_016",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_016.jpg",
+    "reference": "data/raw/Control_GT01/003_016.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_017",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_017.jpg",
+    "reference": "data/raw/Control_GT01/003_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_020",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_020.jpg",
+    "reference": "data/raw/Control_GT01/003_020.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_021",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_021.jpg",
+    "reference": "data/raw/Control_GT01/003_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_023",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_023.jpg",
+    "reference": "data/raw/Control_GT01/003_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_024",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_024.jpg",
+    "reference": "data/raw/Control_GT01/003_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_026",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_026.jpg",
+    "reference": "data/raw/Control_GT01/003_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_027",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_027.jpg",
+    "reference": "data/raw/Control_GT01/003_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_029",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_029.jpg",
+    "reference": "data/raw/Control_GT01/003_029.jpg",
+    "split": "test"
+  },
+  {
+    "id": "003_030",
+    "group": "003",
+    "input": "data/raw/Control_Original01/003_030.jpg",
+    "reference": "data/raw/Control_GT01/003_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "005_004",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_004.jpg",
+    "reference": "data/raw/Control_GT01/005_004.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "005_009",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_009.jpg",
+    "reference": "data/raw/Control_GT01/005_009.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "005_010",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_010.jpg",
+    "reference": "data/raw/Control_GT01/005_010.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "005_017",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_017.jpg",
+    "reference": "data/raw/Control_GT01/005_017.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "005_018",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_018.jpg",
+    "reference": "data/raw/Control_GT01/005_018.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "005_025",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_025.jpg",
+    "reference": "data/raw/Control_GT01/005_025.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "005_027",
+    "group": "005",
+    "input": "data/raw/Control_Original01/005_027.jpg",
+    "reference": "data/raw/Control_GT01/005_027.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "006_004",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_004.jpg",
+    "reference": "data/raw/Control_GT01/006_004.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_005",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_005.jpg",
+    "reference": "data/raw/Control_GT01/006_005.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_006",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_006.jpg",
+    "reference": "data/raw/Control_GT01/006_006.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_012",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_012.jpg",
+    "reference": "data/raw/Control_GT01/006_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_014",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_014.jpg",
+    "reference": "data/raw/Control_GT01/006_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_015",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_015.jpg",
+    "reference": "data/raw/Control_GT01/006_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_016",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_016.jpg",
+    "reference": "data/raw/Control_GT01/006_016.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_021",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_021.jpg",
+    "reference": "data/raw/Control_GT01/006_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_023",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_023.jpg",
+    "reference": "data/raw/Control_GT01/006_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_024",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_024.jpg",
+    "reference": "data/raw/Control_GT01/006_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_026",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_026.jpg",
+    "reference": "data/raw/Control_GT01/006_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_028",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_028.jpg",
+    "reference": "data/raw/Control_GT01/006_028.jpg",
+    "split": "test"
+  },
+  {
+    "id": "006_029",
+    "group": "006",
+    "input": "data/raw/Control_Original01/006_029.jpg",
+    "reference": "data/raw/Control_GT01/006_029.jpg",
+    "split": "test"
+  },
+  {
+    "id": "007_012",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_012.jpg",
+    "reference": "data/raw/Control_GT01/007_012.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_015",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_015.jpg",
+    "reference": "data/raw/Control_GT01/007_015.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_016",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_016.jpg",
+    "reference": "data/raw/Control_GT01/007_016.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_017",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_017.jpg",
+    "reference": "data/raw/Control_GT01/007_017.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_020",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_020.jpg",
+    "reference": "data/raw/Control_GT01/007_020.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_021",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_021.jpg",
+    "reference": "data/raw/Control_GT01/007_021.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_022",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_022.jpg",
+    "reference": "data/raw/Control_GT01/007_022.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_026",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_026.jpg",
+    "reference": "data/raw/Control_GT01/007_026.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_030",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_030.jpg",
+    "reference": "data/raw/Control_GT01/007_030.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "007_031",
+    "group": "007",
+    "input": "data/raw/Control_Original01/007_031.jpg",
+    "reference": "data/raw/Control_GT01/007_031.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "008_001",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_001.jpg",
+    "reference": "data/raw/Control_GT01/008_001.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_010",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_010.jpg",
+    "reference": "data/raw/Control_GT01/008_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_016",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_016.jpg",
+    "reference": "data/raw/Control_GT01/008_016.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_017",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_017.jpg",
+    "reference": "data/raw/Control_GT01/008_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_018",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_018.jpg",
+    "reference": "data/raw/Control_GT01/008_018.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_020",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_020.jpg",
+    "reference": "data/raw/Control_GT01/008_020.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_021",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_021.jpg",
+    "reference": "data/raw/Control_GT01/008_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_022",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_022.jpg",
+    "reference": "data/raw/Control_GT01/008_022.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_024",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_024.jpg",
+    "reference": "data/raw/Control_GT01/008_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_026",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_026.jpg",
+    "reference": "data/raw/Control_GT01/008_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_027",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_027.jpg",
+    "reference": "data/raw/Control_GT01/008_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_028",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_028.jpg",
+    "reference": "data/raw/Control_GT01/008_028.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_029",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_029.jpg",
+    "reference": "data/raw/Control_GT01/008_029.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_030",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_030.jpg",
+    "reference": "data/raw/Control_GT01/008_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_031",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_031.jpg",
+    "reference": "data/raw/Control_GT01/008_031.jpg",
+    "split": "test"
+  },
+  {
+    "id": "008_032",
+    "group": "008",
+    "input": "data/raw/Control_Original01/008_032.jpg",
+    "reference": "data/raw/Control_GT01/008_032.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_005",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_005.jpg",
+    "reference": "data/raw/Control_GT01/009_005.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_007",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_007.jpg",
+    "reference": "data/raw/Control_GT01/009_007.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_009",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_009.jpg",
+    "reference": "data/raw/Control_GT01/009_009.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_015",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_015.jpg",
+    "reference": "data/raw/Control_GT01/009_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_018",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_018.jpg",
+    "reference": "data/raw/Control_GT01/009_018.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_020",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_020.jpg",
+    "reference": "data/raw/Control_GT01/009_020.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_021",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_021.jpg",
+    "reference": "data/raw/Control_GT01/009_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_025",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_025.jpg",
+    "reference": "data/raw/Control_GT01/009_025.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_026",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_026.jpg",
+    "reference": "data/raw/Control_GT01/009_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_027",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_027.jpg",
+    "reference": "data/raw/Control_GT01/009_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_029",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_029.jpg",
+    "reference": "data/raw/Control_GT01/009_029.jpg",
+    "split": "test"
+  },
+  {
+    "id": "009_030",
+    "group": "009",
+    "input": "data/raw/Control_Original01/009_030.jpg",
+    "reference": "data/raw/Control_GT01/009_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "010_010",
+    "group": "010",
+    "input": "data/raw/Control_Original01/010_010.jpg",
+    "reference": "data/raw/Control_GT01/010_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "010_011",
+    "group": "010",
+    "input": "data/raw/Control_Original01/010_011.jpg",
+    "reference": "data/raw/Control_GT01/010_011.jpg",
+    "split": "test"
+  },
+  {
+    "id": "010_017",
+    "group": "010",
+    "input": "data/raw/Control_Original01/010_017.jpg",
+    "reference": "data/raw/Control_GT01/010_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "010_018",
+    "group": "010",
+    "input": "data/raw/Control_Original01/010_018.jpg",
+    "reference": "data/raw/Control_GT01/010_018.jpg",
+    "split": "test"
+  },
+  {
+    "id": "010_028",
+    "group": "010",
+    "input": "data/raw/Control_Original01/010_028.jpg",
+    "reference": "data/raw/Control_GT01/010_028.jpg",
+    "split": "test"
+  },
+  {
+    "id": "010_030",
+    "group": "010",
+    "input": "data/raw/Control_Original01/010_030.jpg",
+    "reference": "data/raw/Control_GT01/010_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_003",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_003.jpg",
+    "reference": "data/raw/Control_GT02/011_003.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_004",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_004.jpg",
+    "reference": "data/raw/Control_GT02/011_004.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_005",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_005.jpg",
+    "reference": "data/raw/Control_GT02/011_005.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_007",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_007.jpg",
+    "reference": "data/raw/Control_GT02/011_007.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_009",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_009.jpg",
+    "reference": "data/raw/Control_GT02/011_009.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_011",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_011.jpg",
+    "reference": "data/raw/Control_GT02/011_011.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_014",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_014.jpg",
+    "reference": "data/raw/Control_GT02/011_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_015",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_015.jpg",
+    "reference": "data/raw/Control_GT02/011_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_016",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_016.jpg",
+    "reference": "data/raw/Control_GT02/011_016.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_017",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_017.jpg",
+    "reference": "data/raw/Control_GT02/011_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_018",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_018.jpg",
+    "reference": "data/raw/Control_GT02/011_018.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_021",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_021.jpg",
+    "reference": "data/raw/Control_GT02/011_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_023",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_023.jpg",
+    "reference": "data/raw/Control_GT02/011_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_024",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_024.jpg",
+    "reference": "data/raw/Control_GT02/011_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_025",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_025.jpg",
+    "reference": "data/raw/Control_GT02/011_025.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_026",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_026.jpg",
+    "reference": "data/raw/Control_GT02/011_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_027",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_027.jpg",
+    "reference": "data/raw/Control_GT02/011_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_029",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_029.jpg",
+    "reference": "data/raw/Control_GT02/011_029.jpg",
+    "split": "test"
+  },
+  {
+    "id": "011_030",
+    "group": "011",
+    "input": "data/raw/Control_Original02/011_030.jpg",
+    "reference": "data/raw/Control_GT02/011_030.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_007",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_007.jpg",
+    "reference": "data/raw/Control_GT02/012_007.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_015",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_015.jpg",
+    "reference": "data/raw/Control_GT02/012_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_020",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_020.jpg",
+    "reference": "data/raw/Control_GT02/012_020.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_021",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_021.jpg",
+    "reference": "data/raw/Control_GT02/012_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_022",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_022.jpg",
+    "reference": "data/raw/Control_GT02/012_022.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_023",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_023.jpg",
+    "reference": "data/raw/Control_GT02/012_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "012_025",
+    "group": "012",
+    "input": "data/raw/Control_Original02/012_025.jpg",
+    "reference": "data/raw/Control_GT02/012_025.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_007",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_007.jpg",
+    "reference": "data/raw/Control_GT02/013_007.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_013",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_013.jpg",
+    "reference": "data/raw/Control_GT02/013_013.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_014",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_014.jpg",
+    "reference": "data/raw/Control_GT02/013_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_015",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_015.jpg",
+    "reference": "data/raw/Control_GT02/013_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_017",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_017.jpg",
+    "reference": "data/raw/Control_GT02/013_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_019",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_019.jpg",
+    "reference": "data/raw/Control_GT02/013_019.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_023",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_023.jpg",
+    "reference": "data/raw/Control_GT02/013_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_024",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_024.jpg",
+    "reference": "data/raw/Control_GT02/013_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_025",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_025.jpg",
+    "reference": "data/raw/Control_GT02/013_025.jpg",
+    "split": "test"
+  },
+  {
+    "id": "013_026",
+    "group": "013",
+    "input": "data/raw/Control_Original02/013_026.jpg",
+    "reference": "data/raw/Control_GT02/013_026.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_002",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_002.jpg",
+    "reference": "data/raw/Control_GT02/014_002.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_004",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_004.jpg",
+    "reference": "data/raw/Control_GT02/014_004.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_006",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_006.jpg",
+    "reference": "data/raw/Control_GT02/014_006.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_010",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_010.jpg",
+    "reference": "data/raw/Control_GT02/014_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_012",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_012.jpg",
+    "reference": "data/raw/Control_GT02/014_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_013",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_013.jpg",
+    "reference": "data/raw/Control_GT02/014_013.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_014",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_014.jpg",
+    "reference": "data/raw/Control_GT02/014_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_019",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_019.jpg",
+    "reference": "data/raw/Control_GT02/014_019.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_021",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_021.jpg",
+    "reference": "data/raw/Control_GT02/014_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_022",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_022.jpg",
+    "reference": "data/raw/Control_GT02/014_022.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_024",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_024.jpg",
+    "reference": "data/raw/Control_GT02/014_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "014_027",
+    "group": "014",
+    "input": "data/raw/Control_Original02/014_027.jpg",
+    "reference": "data/raw/Control_GT02/014_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "015_001",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_001.jpg",
+    "reference": "data/raw/Control_GT02/015_001.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_002",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_002.jpg",
+    "reference": "data/raw/Control_GT02/015_002.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_004",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_004.jpg",
+    "reference": "data/raw/Control_GT02/015_004.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_005",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_005.jpg",
+    "reference": "data/raw/Control_GT02/015_005.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_006",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_006.jpg",
+    "reference": "data/raw/Control_GT02/015_006.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_008",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_008.jpg",
+    "reference": "data/raw/Control_GT02/015_008.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_009",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_009.jpg",
+    "reference": "data/raw/Control_GT02/015_009.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_010",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_010.jpg",
+    "reference": "data/raw/Control_GT02/015_010.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_011",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_011.jpg",
+    "reference": "data/raw/Control_GT02/015_011.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_013",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_013.jpg",
+    "reference": "data/raw/Control_GT02/015_013.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_014",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_014.jpg",
+    "reference": "data/raw/Control_GT02/015_014.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_016",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_016.jpg",
+    "reference": "data/raw/Control_GT02/015_016.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_017",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_017.jpg",
+    "reference": "data/raw/Control_GT02/015_017.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_019",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_019.jpg",
+    "reference": "data/raw/Control_GT02/015_019.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_020",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_020.jpg",
+    "reference": "data/raw/Control_GT02/015_020.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_021",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_021.jpg",
+    "reference": "data/raw/Control_GT02/015_021.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_023",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_023.jpg",
+    "reference": "data/raw/Control_GT02/015_023.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "015_025",
+    "group": "015",
+    "input": "data/raw/Control_Original02/015_025.jpg",
+    "reference": "data/raw/Control_GT02/015_025.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "016_008",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_008.jpg",
+    "reference": "data/raw/Control_GT02/016_008.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_012",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_012.jpg",
+    "reference": "data/raw/Control_GT02/016_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_017",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_017.jpg",
+    "reference": "data/raw/Control_GT02/016_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_019",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_019.jpg",
+    "reference": "data/raw/Control_GT02/016_019.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_021",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_021.jpg",
+    "reference": "data/raw/Control_GT02/016_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_023",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_023.jpg",
+    "reference": "data/raw/Control_GT02/016_023.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_024",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_024.jpg",
+    "reference": "data/raw/Control_GT02/016_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_025",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_025.jpg",
+    "reference": "data/raw/Control_GT02/016_025.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_027",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_027.jpg",
+    "reference": "data/raw/Control_GT02/016_027.jpg",
+    "split": "test"
+  },
+  {
+    "id": "016_028",
+    "group": "016",
+    "input": "data/raw/Control_Original02/016_028.jpg",
+    "reference": "data/raw/Control_GT02/016_028.jpg",
+    "split": "test"
+  },
+  {
+    "id": "017_002",
+    "group": "017",
+    "input": "data/raw/Control_Original02/017_002.jpg",
+    "reference": "data/raw/Control_GT02/017_002.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "017_005",
+    "group": "017",
+    "input": "data/raw/Control_Original02/017_005.jpg",
+    "reference": "data/raw/Control_GT02/017_005.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "017_018",
+    "group": "017",
+    "input": "data/raw/Control_Original02/017_018.jpg",
+    "reference": "data/raw/Control_GT02/017_018.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "017_021",
+    "group": "017",
+    "input": "data/raw/Control_Original02/017_021.jpg",
+    "reference": "data/raw/Control_GT02/017_021.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "017_024",
+    "group": "017",
+    "input": "data/raw/Control_Original02/017_024.jpg",
+    "reference": "data/raw/Control_GT02/017_024.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_012",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_012.jpg",
+    "reference": "data/raw/Control_GT02/019_012.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_013",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_013.jpg",
+    "reference": "data/raw/Control_GT02/019_013.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_015",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_015.jpg",
+    "reference": "data/raw/Control_GT02/019_015.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_016",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_016.jpg",
+    "reference": "data/raw/Control_GT02/019_016.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_018",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_018.jpg",
+    "reference": "data/raw/Control_GT02/019_018.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_020",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_020.jpg",
+    "reference": "data/raw/Control_GT02/019_020.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_021",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_021.jpg",
+    "reference": "data/raw/Control_GT02/019_021.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_023",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_023.jpg",
+    "reference": "data/raw/Control_GT02/019_023.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "019_027",
+    "group": "019",
+    "input": "data/raw/Control_Original02/019_027.jpg",
+    "reference": "data/raw/Control_GT02/019_027.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "020_010",
+    "group": "020",
+    "input": "data/raw/Control_Original02/020_010.jpg",
+    "reference": "data/raw/Control_GT02/020_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "020_012",
+    "group": "020",
+    "input": "data/raw/Control_Original02/020_012.jpg",
+    "reference": "data/raw/Control_GT02/020_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "020_013",
+    "group": "020",
+    "input": "data/raw/Control_Original02/020_013.jpg",
+    "reference": "data/raw/Control_GT02/020_013.jpg",
+    "split": "test"
+  },
+  {
+    "id": "020_014",
+    "group": "020",
+    "input": "data/raw/Control_Original02/020_014.jpg",
+    "reference": "data/raw/Control_GT02/020_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "020_017",
+    "group": "020",
+    "input": "data/raw/Control_Original02/020_017.jpg",
+    "reference": "data/raw/Control_GT02/020_017.jpg",
+    "split": "test"
+  },
+  {
+    "id": "021_002",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_002.jpg",
+    "reference": "data/raw/Control_GT02/021_002.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "021_011",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_011.jpg",
+    "reference": "data/raw/Control_GT02/021_011.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "021_014",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_014.jpg",
+    "reference": "data/raw/Control_GT02/021_014.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "021_020",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_020.jpg",
+    "reference": "data/raw/Control_GT02/021_020.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "021_021",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_021.jpg",
+    "reference": "data/raw/Control_GT02/021_021.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "021_023",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_023.jpg",
+    "reference": "data/raw/Control_GT02/021_023.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "021_025",
+    "group": "021",
+    "input": "data/raw/Control_Original02/021_025.jpg",
+    "reference": "data/raw/Control_GT02/021_025.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "023_013",
+    "group": "023",
+    "input": "data/raw/Control_Original02/023_013.jpg",
+    "reference": "data/raw/Control_GT02/023_013.jpg",
+    "split": "test"
+  },
+  {
+    "id": "023_016",
+    "group": "023",
+    "input": "data/raw/Control_Original02/023_016.jpg",
+    "reference": "data/raw/Control_GT02/023_016.jpg",
+    "split": "test"
+  },
+  {
+    "id": "023_018",
+    "group": "023",
+    "input": "data/raw/Control_Original02/023_018.jpg",
+    "reference": "data/raw/Control_GT02/023_018.jpg",
+    "split": "test"
+  },
+  {
+    "id": "023_021",
+    "group": "023",
+    "input": "data/raw/Control_Original02/023_021.jpg",
+    "reference": "data/raw/Control_GT02/023_021.jpg",
+    "split": "test"
+  },
+  {
+    "id": "023_024",
+    "group": "023",
+    "input": "data/raw/Control_Original02/023_024.jpg",
+    "reference": "data/raw/Control_GT02/023_024.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_003",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_003.jpg",
+    "reference": "data/raw/Control_GT02/024_003.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_007",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_007.jpg",
+    "reference": "data/raw/Control_GT02/024_007.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_010",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_010.jpg",
+    "reference": "data/raw/Control_GT02/024_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_012",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_012.jpg",
+    "reference": "data/raw/Control_GT02/024_012.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_014",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_014.jpg",
+    "reference": "data/raw/Control_GT02/024_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_015",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_015.jpg",
+    "reference": "data/raw/Control_GT02/024_015.jpg",
+    "split": "test"
+  },
+  {
+    "id": "024_019",
+    "group": "024",
+    "input": "data/raw/Control_Original02/024_019.jpg",
+    "reference": "data/raw/Control_GT02/024_019.jpg",
+    "split": "test"
+  },
+  {
+    "id": "025_004",
+    "group": "025",
+    "input": "data/raw/Control_Original02/025_004.jpg",
+    "reference": "data/raw/Control_GT02/025_004.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "025_005",
+    "group": "025",
+    "input": "data/raw/Control_Original02/025_005.jpg",
+    "reference": "data/raw/Control_GT02/025_005.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "025_008",
+    "group": "025",
+    "input": "data/raw/Control_Original02/025_008.jpg",
+    "reference": "data/raw/Control_GT02/025_008.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "025_016",
+    "group": "025",
+    "input": "data/raw/Control_Original02/025_016.jpg",
+    "reference": "data/raw/Control_GT02/025_016.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "025_023",
+    "group": "025",
+    "input": "data/raw/Control_Original02/025_023.jpg",
+    "reference": "data/raw/Control_GT02/025_023.jpg",
+    "split": "validation"
+  },
+  {
+    "id": "026_010",
+    "group": "026",
+    "input": "data/raw/Control_Original02/026_010.jpg",
+    "reference": "data/raw/Control_GT02/026_010.jpg",
+    "split": "test"
+  },
+  {
+    "id": "026_014",
+    "group": "026",
+    "input": "data/raw/Control_Original02/026_014.jpg",
+    "reference": "data/raw/Control_GT02/026_014.jpg",
+    "split": "test"
+  },
+  {
+    "id": "026_016",
+    "group": "026",
+    "input": "data/raw/Control_Original02/026_016.jpg",
+    "reference": "data/raw/Control_GT02/026_016.jpg",
+    "split": "test"
+  }
+]

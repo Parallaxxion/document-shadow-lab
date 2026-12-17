@@ -1,0 +1,100 @@
+[
+  {
+    "group": "005",
+    "comparator": "closing",
+    "psnr": 0.2635748469058683,
+    "ssim": -0.0009157383056948021,
+    "foreground_mae": 0.5946361295570348
+  },
+  {
+    "group": "005",
+    "comparator": "proposed",
+    "psnr": 0.015960678154399943,
+    "ssim": -0.0021272979834029426,
+    "foreground_mae": -0.2099905275969718
+  },
+  {
+    "group": "007",
+    "comparator": "closing",
+    "psnr": 0.2236179696427989,
+    "ssim": 0.0007383277319715775,
+    "foreground_mae": -0.9946127828165281
+  },
+  {
+    "group": "007",
+    "comparator": "proposed",
+    "psnr": 0.09095718087960236,
+    "ssim": -0.0011459042630290739,
+    "foreground_mae": -2.131402567489914
+  },
+  {
+    "group": "015",
+    "comparator": "closing",
+    "psnr": 0.4236869947432531,
+    "ssim": -0.0014332049190933782,
+    "foreground_mae": -0.04681286238422899
+  },
+  {
+    "group": "015",
+    "comparator": "proposed",
+    "psnr": 0.03432703320102348,
+    "ssim": -0.0022895983788033814,
+    "foreground_mae": -0.9505655152876145
+  },
+  {
+    "group": "017",
+    "comparator": "closing",
+    "psnr": 0.15752304626423452,
+    "ssim": -0.0024246042968421033,
+    "foreground_mae": -0.33667345807734606
+  },
+  {
+    "group": "017",
+    "comparator": "proposed",
+    "psnr": 0.009432465463675044,
+    "ssim": -0.0024335326129740764,
+    "foreground_mae": -0.5399885341544639
+  },
+  {
+    "group": "019",
+    "comparator": "closing",
+    "psnr": 0.42551888898776724,
+    "ssim": -0.005882990446759884,
+    "foreground_mae": -0.12493568523585097
+  },
+  {
+    "group": "019",
+    "comparator": "proposed",
+    "psnr": -0.0724408037259856,
+    "ssim": -0.005179557308060634,
+    "foreground_mae": 0.15657486061829573
+  },
+  {
+    "group": "021",
+    "comparator": "closing",
+    "psnr": 0.48709157441257034,
+    "ssim": -0.00012155185291673476,
+    "foreground_mae": -0.416659197251839
+  },
+  {
+    "group": "021",
+    "comparator": "proposed",
+    "psnr": 0.08451926860682235,
+    "ssim": -0.00043247124362488787,
+    "foreground_mae": -0.6011138866320049
+  },
+  {
+    "group": "025",
+    "comparator": "closing",
+    "psnr": 0.31338199710611647,
+    "ssim": -0.0008735266932262675,
+    "foreground_mae": -0.8598158566190186
+  },
+  {
+    "group": "025",
+    "comparator": "proposed",
+    "psnr": 0.08662898433575705,
+    "ssim": -0.0022132828646433955,
+    "foreground_mae": -1.2676457460043444
+  }
+]

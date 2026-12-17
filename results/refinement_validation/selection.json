@@ -1,0 +1,6 @@
+{
+  "selected": "protected_0.25",
+  "max_pixel_difference_uint8_vs_float_morphology": 0,
+  "selection_rule": "among nonzero-protection candidates whose mean foreground MAE is <= the closing baseline, choose highest mean PSNR; if none qualify, do not promote",
+  "note": "Timings are contended and not performance claims; rerun timing on idle machine."
+}

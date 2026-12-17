@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "frozen_date": "2026-12-13",
+  "selection_rule": "Short readable source phrases only, with less than 40 Chinese characters transcribed per original book/source. Chosen from original images without enhancement or OCR output. Tiny convenience check, not a Chinese OCR benchmark.",
+  "rois": [
+    {
+      "id": "osr003_title",
+      "image_id": "osr_Test003",
+      "image": "data/public_chinese/images/osr_Test003.jpg",
+      "box": [
+        700,
+        220,
+        2110,
+        465
+      ],
+      "text": "选择图画书的方法",
+      "psm": 6,
+      "coordinate_system": "raw file pixels; top-left inclusive and bottom-right exclusive; all selected ROI images have EXIF orientation 1",
+      "transcription_method": "AI visual transcription from the original image; independently checked by a second AI agent; neither used OCR output or enhancement results.",
+      "review_status": "Independent second AI visual review completed on final short ROI; text and crop boundary passed."
+    },
+    {
+      "id": "osr003_sentence",
+      "image_id": "osr_Test003",
+      "image": "data/public_chinese/images/osr_Test003.jpg",
+      "box": [
+        150,
+        3160,
+        1550,
+        3350
+      ],
+      "text": "是通过文字来看图画书的。",
+      "psm": 6,
+      "coordinate_system": "raw file pixels; top-left inclusive and bottom-right exclusive; all selected ROI images have EXIF orientation 1",
+      "transcription_method": "AI visual transcription from the original image; independently checked by a second AI agent; neither used OCR output or enhancement results.",
+      "review_status": "Independent second AI visual review completed on final short ROI; text and crop boundary passed."
+    },
+    {
+      "id": "osr005_six",
+      "image_id": "osr_Test005",
+      "image": "data/public_chinese/images/osr_Test005.jpg",
+      "box": [
+        55,
+        170,
+        370,
+        213
+      ],
+      "text": "一乐说：“我要六片肉。”",
+      "psm": 6,
+      "coordinate_system": "raw file pixels; top-left inclusive and bottom-right exclusive; all selected ROI images have EXIF orientation 1",
+      "transcription_method": "AI visual transcription from the original image; independently checked by a second AI agent; neither used OCR output or enhancement results.",
+      "review_status": "Independent second AI visual review completed on final short ROI; text and crop boundary passed."
+    },
+    {
+      "id": "osr005_half",
+      "image_id": "osr_Test005",
+      "image": "data/public_chinese/images/osr_Test005.jpg",
+      "box": [
+        55,
+        315,
+        490,
+        360
+      ],
+      "text": "许三观说：“肥瘦各一半才好吃。”",
+      "psm": 6,
+      "coordinate_system": "raw file pixels; top-left inclusive and bottom-right exclusive; all selected ROI images have EXIF orientation 1",
+      "transcription_method": "AI visual transcription from the original image; independently checked by a second AI agent; neither used OCR output or enhancement results.",
+      "review_status": "Independent second AI visual review completed on final short ROI; text and crop boundary passed."
+    },
+    {
+      "id": "rapid_contract_line",
+      "image_id": "rapid_demo",
+      "image": "data/public_chinese/images/rapid_demo.jpg",
+      "box": [
+        145,
+        289,
+        263,
+        314
+      ],
+      "text": "1、乙方按甲方要求，",
+      "psm": 6,
+      "coordinate_system": "raw file pixels; top-left inclusive and bottom-right exclusive; all selected ROI images have EXIF orientation 1",
+      "transcription_method": "AI visual transcription from the original image; independently checked by a second AI agent; neither used OCR output or enhancement results.",
+      "transcription_notes": "Restricted to the clearly legible first clause during independent pre-OCR annotation review; ambiguous low-resolution continuation excluded, not guessed. Text selection did not use any OCR or enhancement result.",
+      "review_status": "Independent second AI visual review completed on final short ROI; text and crop boundary passed."
+    }
+  ],
+  "review_summary": {
+    "reviewer_type": "two AI agents, not human expert annotations",
+    "final_roi_count": 5,
+    "chinese_character_count": 46,
+    "alphanumeric_character_count": 47,
+    "status": "locked after independent visual text and boundary review",
+    "annotation_revision": "Contract crop was reduced to unambiguous first clause during pre-OCR review. No OCR outcomes informed selection."
+  }
+}

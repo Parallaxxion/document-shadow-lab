@@ -1,0 +1,9 @@
+{
+  "selected": "edge",
+  "valid": [
+    "edge"
+  ],
+  "rule": "no regression on validation boundary MAE, chroma error, PSNR and foreground MAE; maximize PSNR",
+  "sha256": "6ad13dcd3eccdd8611873decd8b63c430b2b7601dc5c9e85dfd66f30690d767f",
+  "inference_sha256": "e6b8f2a9cf4537e70829f19cec3eed6958b746bf29b71aa462442bd70342ccd6"
+}

@@ -1,0 +1,1 @@
+"""Document shadow course project."""

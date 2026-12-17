@@ -1,0 +1,16 @@
+{
+  "closing": {
+    "kernel": 15,
+    "sigma": 7.0,
+    "threshold": 0.88,
+    "max_gain": 3.0,
+    "target_quantile": 95.0
+  },
+  "proposed": {
+    "kernel": 41,
+    "sigma": 7.0,
+    "threshold": 0.88,
+    "max_gain": 3.0,
+    "target_quantile": 95.0
+  }
+}

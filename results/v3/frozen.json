@@ -1,0 +1,28 @@
+{
+  "candidates": {
+    "V2": null,
+    "A": [
+      0.2,
+      1
+    ],
+    "B": [
+      0.35,
+      1
+    ],
+    "C": [
+      0.35,
+      0.85
+    ],
+    "D": [
+      0.5,
+      0.85
+    ]
+  },
+  "selected": "D",
+  "parameters": [
+    0.5,
+    0.85
+  ],
+  "rule": "lower nonshadow MAE, shadow MAE increase <=2, foreground MAE no worse, PSNR no worse; maximize PSNR",
+  "sha256": "aed107287f6b4a83fd7193cd6e8de3bb4759031d756196f210bc9a83aadda6c0"
+}

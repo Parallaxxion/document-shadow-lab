@@ -1,0 +1,23 @@
+{
+  "method": "refined",
+  "config": {
+    "kernel": 41,
+    "sigma": 7.0,
+    "threshold": 0.88,
+    "max_gain": 3.0,
+    "target_quantile": 95.0
+  },
+  "protection": 0.25,
+  "validation_n": 61,
+  "selected_by": "among nonzero-protection candidates whose mean foreground MAE is <= the closing baseline, choose highest mean PSNR; if none qualify, do not promote",
+  "algorithm_sha256": "5c509866ef5ef5739099936ad8bd0e1e120ed6a73eeb6fff742d7314fd15d25f",
+  "original_test_results_already_seen": true,
+  "test_used_for_this_selection": false,
+  "validation_summary": {
+    "psnr": 18.871332276034135,
+    "ssim": 0.9090316770501645,
+    "mae": 26.328792919362076,
+    "foreground_mae": 22.170220740879717,
+    "ms_contended": 56.8000908299792
+  }
+}
