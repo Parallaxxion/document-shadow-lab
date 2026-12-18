@@ -8,6 +8,9 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse,JSONResponse,Response
 from starlette.concurrency import run_in_threadpool
 from src.image_io import as_rgb
+from src.scan import scan
+from src.hd import hd
+from src.natural import fine
 from src.local_correction import correct
 
 ROOT=Path(__file__).resolve().parent
@@ -45,8 +48,15 @@ def process(data,side,power,lab,mode,pdf):
                 x=as_rgb(im,side)
         except (OSError,ValueError,Image.DecompressionBombError,SyntaxError) as exc:
             raise HTTPException(422,'请使用有效的 JPG、PNG 或 WebP 图片，像素不超过 3200 万。') from exc
-        y,v2,v3,d,w=correct(x,power)
-        if mode=='ocr':
+        if lab or mode in ('reading','ocr'):
+            y,v2,v3,d,w=correct(x,power)
+        if mode=='hd':
+            output=hd(x,power)
+        elif mode=='natural':
+            output=fine(x,power)
+        elif mode=='scan':
+            output=scan(x,power)
+        elif mode=='ocr':
             import numpy as np
             output=np.rint(x+power*(v2.astype(np.float32)-x)).astype('uint8')
         else:
@@ -57,14 +67,18 @@ def process(data,side,power,lab,mode,pdf):
             return buf.getvalue()
         result=dict(original=encode(x),output=encode(output),width=x.shape[1],height=x.shape[0])
         if lab:
-            result["reading"]=encode(y) if mode=="ocr" else result["output"]
+            result["reading"]=encode(y) if mode!="reading" else result["output"]
+            result['v5']=encode(scan(x))
+            result['natural']=encode(fine(x))
+            white,bg,mask=hd(x,diagnostics=True)
+            result.update(hd=encode(white),paper=encode(bg),mask=encode(mask))
             from studio_lab import inspect_stages
             result.update(inspect_stages(x,power,encode))
         return result
 
 @app.post('/process')
 async def api(request:Request,side:int=1600,power:float=.85,lab:bool=False,mode:str="reading",pdf:bool=False):
-    if mode not in ("reading","ocr") or side not in (960,1600,2400) or not 0<=power<=1:raise HTTPException(422,'参数超出范围')
+    if mode not in ("reading","ocr","scan","hd","natural") or side not in (960,1600,2400) or not 0<=power<=1:raise HTTPException(422,'参数超出范围')
     raw=bytearray()
     async for block in request.stream():
         if len(raw)+len(block)>16*1024**2:raise HTTPException(413,'图片超过 16 MB，请先缩小。')
@@ -77,4 +91,4 @@ async def api(request:Request,side:int=1600,power:float=.85,lab:bool=False,mode:
 app.mount('/',StaticFiles(directory=ROOT/'studio',html=True))
 if __name__=='__main__':
     import uvicorn
-    uvicorn.run(app,host='127.0.0.1',port=7864,access_log=False)
+    uvicorn.run(app,host='127.0.0.1',port=7886,access_log=False)

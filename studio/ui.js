@@ -63,16 +63,16 @@ document.ondragover=e=>e.preventDefault()
 document.ondrop=e=>{e.preventDefault();const f=e.dataTransfer.files[0];choose(f,f?.name)}
 $('power').oninput=()=>{$('value').textContent=$('power').value+'%';invalidate()}
 $('side').onchange=invalidate;$('apply').onclick=render
-$('reset').onclick=()=>{if(magnify)$('zoom').click();$('power').value=$('mode').value==='ocr'?100:85;$('value').textContent=$('power').value+'%';$('side').value=1600;invalidate();render()}
+$('reset').onclick=()=>{if(magnify)$('zoom').click();$('power').value=$('mode').value==='reading'?85:100;$('value').textContent=$('power').value+'%';$('side').value=1600;invalidate();render()}
 ;['样例一','样例二','样例三','样例四'].forEach((n,i)=>{let b=document.createElement('button');b.innerHTML='<img alt="" src="sample/'+i+'">'+n;b.onclick=()=>choose(true,n,i);$('examples').append(b)})
 $('examples').firstChild.click()
-const stages={original:'原图',v2:'V2 文字保护',v3:'V3 自适应',reading:'V4 边界校正',output:'工作台结果',background:'估计背景',confidence:'基础阴影权重',edge:'边缘修正权重',stroke:'暗笔画分数'}
+const stages={v5:'V5 净纸',natural:'V6 自然',hd:'V6 高清',paper:'V6 纸面',mask:'V6 笔迹权重',original:'原图',v2:'V2 文字保护',v3:'V3 自适应',reading:'V4 边界校正',output:'工作台结果',background:'估计背景',confidence:'基础阴影权重',edge:'边缘修正权重',stroke:'暗笔画分数'}
 for(const el of [$('first'),$('second')]){
  for(const [k,n] of Object.entries(stages))el.add(new Option(n,k))
  el.onchange=compareStages
 }
-$('first').value='v2';$('second').value='output'
-for(const [title,l,r] of [['V2 与 V3','v2','v3'],['V3 与 V4','v3','reading'],['背景估计','original','background'],['笔画保护区域','original','stroke'],['阴影权重变化','confidence','edge'],['最终效果','original','output']]){
+$('first').value='v5';$('second').value='hd'
+for(const [title,l,r] of [['V5 与高清','v5','hd'],['自然与高清','natural','hd'],['笔迹权重','original','mask'],['V2 与 V3','v2','v3'],['V3 与 V4','v3','reading'],['背景估计','original','background'],['笔画保护区域','original','stroke'],['阴影权重变化','confidence','edge'],['最终效果','original','output']]){
  const b=document.createElement('button');b.textContent=title;b.onclick=()=>{$('first').value=l;$('second').value=r;compareStages()};$('presets').append(b)
 }
 function histogram(img){
@@ -88,7 +88,7 @@ async function compareStages(){
  const token=++generation,l=$('first').value,r=$('second').value
  $('before').src=data[l];$('after').src=data[r];$('left').textContent=stages[l];$('right').textContent=stages[r]
  $('legend').textContent='蓝 · '+stages[l]+'　橙 · '+stages[r]
- $('explain').textContent=({edge:'越白代表局部校正权重越大。边缘修正会参考附近纸面的亮度变化。',stroke:'越白表示局部越暗，算法减少对这些像素的额外提亮。深色图案也可能被选中。',background:'通过闭运算和加权高斯滤波估计纸面光照，尽量排除文字。',v3:'V3 对接近目标亮度的纸面减少校正。V2 为完整增益，V3 使用工作台强度。',reading:'V4 结合局部边缘修正权重。可观察阴影交界处和正常区域的变化。'})[r]||'横轴表示灰度，纵轴表示各灰度的像素数。'
+ $('explain').textContent=({hd:'实验室的 V5、自然与高清均按 100% 强度比较。高清模式会改变纸张底色。',mask:'越白表示保留越多局部对比度。浅色线条和透印仍可能混淆。',edge:'越白代表局部校正权重越大。边缘修正会参考附近纸面的亮度变化。',stroke:'越白表示局部越暗，算法减少对这些像素的额外提亮。深色图案也可能被选中。',background:'通过闭运算和加权高斯滤波估计纸面光照，尽量排除文字。',v3:'V3 对接近目标亮度的纸面减少校正。V2 为完整增益，V3 使用工作台强度。',reading:'V4 结合局部边缘修正权重。可观察阴影交界处和正常区域的变化。'})[r]||'横轴表示灰度，纵轴表示各灰度的像素数。'
  try{await Promise.all([$('before').decode(),$('after').decode()])}catch{return}
  if(token!==generation||!labMode)return
  const hs=[histogram($('before')),histogram($('after'))],peak=Math.max(...hs[0],...hs[1]),ctx=$('hist').getContext('2d')
@@ -109,8 +109,8 @@ $('lab').onclick=async()=>{
 }
 $('mode').onchange=()=>{
  const ocr=$('mode').value==='ocr'
- $('note').textContent=ocr?'V2 · 输出供识别的图片，不提取文字':'V4 · 优先改善纸面亮度和阴影边界'
- $('power').value=ocr?100:85;$('value').textContent=$('power').value+'%'
+ $('note').textContent=$('mode').value==='hd'?'V6 · 白纸文字优先，浅色图表建议用自然保真':$('mode').value==='natural'?'V6 · 保留纸色并加强浅色细线':$('mode').value==='scan'?'V5 · 适合白纸文字，浅笔迹可降低强度':ocr?'V2 · 输出供识别的图片，不提取文字':'V4 · 优先改善纸面亮度和阴影边界'
+ $('power').value=$('mode').value==='reading'?85:100;$('value').textContent=$('power').value+'%'
  invalidate();render()
 }
 $('pdf').onclick=async()=>{
