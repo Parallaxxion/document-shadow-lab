@@ -1,0 +1,4 @@
+# 12 月 18 日实拍复核
+此处更新 HANDOFF 第 4–6 项。相机原片、课程论文和演示材料仅限组内。进入 field 运行 python summary.py、python audit.py 和 python summary.py wide.csv 即可复核统计。完整照片不公开。组内从仓库根目录运行 pip install -e 不适用，请按根目录 README 安装依赖，再进入 field，macOS/Linux 设置 export PYTHONPATH=.. 或在 Windows cmd 设置 set PYTHONPATH=.. 。使用组内 photos 目录，或 python import_photos.py 原片目录，再依次 python evaluate.py 和 python sensitivity.py。脚本会覆盖同名 CSV，建议在副本运行。
+
+41 张相机照片按内容分为 10 组，10 张参考，1 张遮挡，4 张重叠不足，26 对通过。12 对局部阴影 RGB MAE 输入/V2/V4 分别为 48.31/18.81/25.30，灰度 SSIM 为 0.8436/0.9245/0.9285。全部 26 对两项均为 V2 更好。主实验内缩 20 像素，最低重叠要求 98%。补充实验内缩 50 像素，重叠门槛 93%，纳入 15 对局部阴影，排序不变。重复拍摄不等于独立文档。参考为同页实拍，非扫描真值。无双人转录，未声称实拍 OCR 提升。
